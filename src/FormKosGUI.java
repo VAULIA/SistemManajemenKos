@@ -41,9 +41,6 @@ public class FormKosGUI extends JFrame {
     public FormKosGUI() {
         this(buatPemilikDefault());
     }
-// HALOOOOOOO
-
-
 
     public FormKosGUI(PemilikKos pemilikAktif) {
         this.kos = new Kos();
@@ -107,6 +104,7 @@ public class FormKosGUI extends JFrame {
         menuList.setBackground(Color.WHITE);
         menuList.setBorder(BorderFactory.createEmptyBorder(8, 12, 8, 12));
 
+        // Dashboard button
         JButton btnDashboard = new JButton("Dashboard");
         btnDashboard.setAlignmentX(Component.LEFT_ALIGNMENT);
         btnDashboard.setMaximumSize(new Dimension(Integer.MAX_VALUE, 38));
