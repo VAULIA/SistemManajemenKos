@@ -41,6 +41,9 @@ public class FormKosGUI extends JFrame {
     public FormKosGUI() {
         this(buatPemilikDefault());
     }
+// HALOOOOOOO
+
+
 
     public FormKosGUI(PemilikKos pemilikAktif) {
         this.kos = new Kos();
